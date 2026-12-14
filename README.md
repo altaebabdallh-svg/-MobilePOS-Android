@@ -1,1 +1,0 @@
-# -MobilePOS-Android
